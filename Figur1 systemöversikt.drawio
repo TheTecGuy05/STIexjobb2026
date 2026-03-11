@@ -1,0 +1,39 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.1">
+  <diagram name="Sida-1" id="gscCdS7ylwa0Is39Yagz">
+    <mxGraphModel dx="744" dy="445" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="X464gVBukgv3hHerDULl-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;PC&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;(Build, Flash Serial Log)&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="170" x="116" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="X464gVBukgv3hHerDULl-3" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;endFill=0;startArrow=none;startFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200.5" y="100" as="sourcePoint" />
+            <mxPoint x="200.5" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X464gVBukgv3hHerDULl-4" connectable="0" parent="X464gVBukgv3hHerDULl-3" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;USB&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X464gVBukgv3hHerDULl-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ESP32&lt;div&gt;(Device&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Under Test)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="135" x="133.5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="X464gVBukgv3hHerDULl-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;endFill=0;startArrow=none;startFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200.75" y="260" as="sourcePoint" />
+            <mxPoint x="200.75" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X464gVBukgv3hHerDULl-9" connectable="0" parent="X464gVBukgv3hHerDULl-8" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;GPIO&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X464gVBukgv3hHerDULl-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ESP32&lt;div&gt;(Testcontroller)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="135" x="133.5" y="350" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
